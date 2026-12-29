@@ -21,8 +21,11 @@ Android 8.0 အထက် လိုပါတယ်။
 ## Install လုပ်နည်း
 
 1. Release page က APK ဖိုင်ကို download လုပ်ပြီး install လုပ်ပါ
+   
 2. App ဖွင့်ပြီး ကိုယ့် ShinePhone username / password နဲ့ login ဝင်ပါ
+   
 3. Home screen ကို ကြာကြာဖိပြီး **Widgets → Solar Widget** ကို ထည့်ပါ
+   
 4.Settings → Apps → Manage apps → Solar Widget → **Autostart On**၊ Battery saver **No restrictions** ထားပေးပါ 
 
 ## Privacy / Security
